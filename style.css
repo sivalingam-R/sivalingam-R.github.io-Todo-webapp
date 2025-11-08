@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("background.jpg");
+  background-size: cover;   /* makes it cover the whole screen */
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* keeps it fixed when scrolling */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.todo-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 320px;
+}
+
+
+h1 {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+input[type="text"]:hover {
+  border-color: #66a6ff;
+  background: #f0f8ff;
+}
+
+/* Focus effect when typing */
+input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.5);
+  background: #e6f2ff;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+li.completed label {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+
+li label {
+  flex: 1;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+.datetime-container {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: rgb(202, 191, 133);
+  word-wrap: break-word;
+}
+
+ .todo-container {
+      width: 300px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeSlideIn 1.2s ease-out forwards;
+
+      /* default border */
+      border: 1px solid transparent;
+      transition: border 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .todo-container:hover {
+      border: 0px transparent;
+      box-shadow: 0 0 20px gold, 0 0 0px  inset;
+    }
+
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    input::placeholder {
+      background: linear-gradient(90deg, #53d8d2, #1fbc56,yellow);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 3s linear infinite;
+      font-family: serif;
+      font-weight: 600;
+      
+    }
+
+    @keyframes gradientMove {
+      0%   { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
